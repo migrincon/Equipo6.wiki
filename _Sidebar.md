@@ -1,3 +1,3 @@
 #### Modelos Semana 1
-* [Modelo de GUI del sistema (interfaces y transiciones)](Modelo GUI)
-* [Modelo de dominio (tipos de datos, entidades)](Modelo Dominio)
+* [Modelo de GUI del sistema](Modelo GUI)
+* [Modelo de dominio](Modelo Dominio)
