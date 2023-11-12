@@ -8,7 +8,7 @@ escribiendo.
 prediseñados o crear su propio tema personalizado para adaptar el aspecto de su sitio
 web o blog según sus necesidades.
 
-* Adinistración de usuarios: Ghost permite a los administradores del sitio web gestionar los usuarios y los roles que tienen acceso al sitio web. Los administradores pueden crear, editar y eliminar usuarios, así como asignarles diferentes roles y permisos según sus necesidades y responsabilidades. Los roles disponibles en Ghost son: Owner, Administrator, Editor, Author y Contributor.
+* Administración de usuarios: Ghost permite a los administradores del sitio web gestionar los usuarios y los roles que tienen acceso al sitio web. Los administradores pueden crear, editar y eliminar usuarios, así como asignarles diferentes roles y permisos según sus necesidades y responsabilidades. Los roles disponibles en Ghost son: Owner, Administrator, Editor, Author y Contributor.
 
 # Casos de Prueba
 
