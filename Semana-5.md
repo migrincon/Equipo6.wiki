@@ -117,7 +117,25 @@ web o blog según sus necesidades.
 
 [Video SE07](https://youtu.be/7X8zftK-GfY )
 
+## Escenario de Prueba 8: SE08 - Creación de varios usuarios de forma manual
 
+**Objetivo:** Validar que el administrador del sitio pueda ingresar al maestro de usuarios, y crear varios usuarios.
+
+**Pasos:**
+- Ingresar a la plataforma Ghost con un usuario administrador.
+- Ingresar a la opción de miembros.
+- Seleccionar la opción de nuevo miembro.
+- Ingresar los datos básicos del primer usuario (nombre y correo)
+- Guardar la información del miembro
+- Ingresar los datos básicos del segundo usuario (nombre y correo)
+- Guardar la información del miembro
+- Ingresar los datos básicos del tercer usuario (nombre y correo)
+- Guardar la información del miembro
+
+**Resultado Esperado:**
+- Los nuevos usuarios se despliegan en el listado de miembros del sitio.
+
+[Video SE08](https://youtu.be/-KKUIBo2hZM)
 
 
 # Pros y Contras de Usar Kraken
