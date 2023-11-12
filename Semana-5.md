@@ -85,6 +85,22 @@ web o blog según sus necesidades.
 **Resultado Esperado:**
 - Los cambios realizados en la previsualización deben reflejar de manera precisa la apariencia final del sitio web después de aplicar el tema personalizado.
 
+## Escenario de Prueba 6: SE06 - Creación de un nuevo usuario de forma manual
+
+**Objetivo:** Validar que el administrador del sitio pueda ingresar al maestro de usuarios, y crear un usuario de forma manual.
+
+**Pasos:**
+- Ingresar a la plataforma Ghost con un usuario administrador.
+- Ingresar a la opción de miembros.
+- Seleccionar la opción de nuevo miembro.
+- Ingresar los datos básicos del usuario (nombre y correo)
+- Guardar la información del miembro
+
+**Resultado Esperado:**
+- El nuevo usuario se despliega en el listado de miembros del sitio.
+
+[Video SE06](https://youtu.be/V1Ce90CSKhg )
+
 
 
 
