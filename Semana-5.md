@@ -101,6 +101,22 @@ web o blog según sus necesidades.
 
 [Video SE06](https://youtu.be/V1Ce90CSKhg )
 
+## Escenario de Prueba 7: SE07 - Creación de un usuario existente
+
+**Objetivo:** Validar que el administrador del sitio pueda ingresar al maestro de usuarios, y el sistema no le permita ingresar un usuario existente.
+
+**Pasos:**
+- Ingresar a la plataforma Ghost con un usuario administrador.
+- Ingresar a la opción de miembros.
+- Seleccionar la opción de nuevo miembro.
+- Ingresar los datos básicos del usuario (nombre y correo)
+- Guardar la información del miembro
+
+**Resultado Esperado:**
+- El nuevo usuario no es creado en la plataforma y por lo tanto el listado de miembros se mantiene igual.
+
+[Video SE07](https://youtu.be/7X8zftK-GfY )
+
 
 
 
