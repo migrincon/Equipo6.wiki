@@ -137,6 +137,24 @@ web o blog según sus necesidades.
 
 [Video SE08](https://youtu.be/-KKUIBo2hZM)
 
+## Escenario de Prueba 9: SE09 - Eliminar un usuario de forma manual
+
+**Objetivo:** Validar que el administrador del sitio pueda ingresar al maestro de usuarios, y eliminar un usuario.
+
+**Pasos:**
+- Ingresar a la plataforma Ghost con un usuario administrador.
+- Ingresar a la opción de miembros.
+- Seleccionar el miembro a eliminar.
+- Selecciónar los ajustes del miembro
+- Seleccionar la opción de eliminar
+- Confirmar la eliminación del miembro
+- Ingresar al listado de miemrbos
+
+**Resultado Esperado:**
+- El listado de miembros no muestra el usuario previamente eliminado
+
+[Video SE09](https://youtu.be/YNPC-c6EtMU)
+
 
 # Pros y Contras de Usar Kraken
 
