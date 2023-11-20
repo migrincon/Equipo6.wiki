@@ -1,3 +1,6 @@
 #### Modelos Semana 1
 * [Modelo de GUI del sistema](Modelo-GUI)
 * [Modelo de dominio](Modelo-Dominio)
+
+#### Funcionalidades Semana 6
+* [Semana 6](semana6)
