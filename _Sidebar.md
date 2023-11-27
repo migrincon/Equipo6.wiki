@@ -4,3 +4,6 @@
 
 #### Funcionalidades Semana 6
 * [Semana 6](semana6)
+
+#### Escenarios Semana 7
+* [Semana 7](semana7)
