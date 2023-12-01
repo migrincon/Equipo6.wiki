@@ -30,3 +30,30 @@ y llenar los campos input y llenarlos de datos aleatorios.
 
 En esta prueba vamos a lanzar 10 monkeys que van a explorar la interzar del formulario desde la url : http://localhost:2368/ghost/#/settings/staff/miguel
 y haciendo click en datos aleatorios de la interfaz.
+
+
+
+
+# Funcionalidad 2 : Gestionar post
+
+## Pruebas Manuales 
+
+
+### Escenario 1:                                       |
+
+
+### Escenario 2: 
+
+
+## Pruebas exploratorias
+El link del repositorio es https://github.com/maparrat/monkeyWeb en el archivo feature2.cy.js
+
+### Escenario 1: Datos aleatorios en el formulario
+
+En esta prueba vamos a lanzar 10 monkeys que van a explorar la interzar del formulario desde la url : http://localhost:2368/ghost/#/posts
+y entrar en links aleatorios.
+
+### Escenario 2: Clicks aleatoerios en el formulario
+
+En esta prueba vamos a lanzar 10 monkeys que van a explorar la interzar del formulario desde la url : http://localhost:2368/ghost/#/posts
+y haciendo click en datos aleatorios de la interfaz.
