@@ -9,3 +9,11 @@ En esta prueba se va a actualizar manualmente los campos de texto para validar e
 | Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados (Id de las incidencias) |
 |---------------------------|---------------------|--------------|---------------|----------------------------------|----------------------------------------|-----------------------|-----------------------------|------------------------------------------------|
 | P01                       | 11/30/2023          | Miguel Parra | Actualizar formulario    | Funcional                        | Postitivo                         | Estado de prueba      |https://youtu.be/dWamku74YE4  |No encontrada                                         |
+
+
+## Escenario 2: Revisar validaroes
+En esta prueba se va a a revizar los validores de texto para confirmar su funcionamiento
+
+| Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados (Id de las incidencias) |
+|---------------------------|---------------------|--------------|---------------|----------------------------------|----------------------------------------|-----------------------|-----------------------------|------------------------------------------------|
+| P02                       | 11/30/2023          | Miguel Parra | Revisar validaroes    |No funcional                    | Negativo                        | Estado de prueba      |https://youtu.be/A1KAmThupZg  |Permite introducir numeros como nombre |
