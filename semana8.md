@@ -3,7 +3,7 @@
 ## Pruebas Manuales 
 En estas pruebas se validan funcionalidades basicas del sistema buscando defectos de un usurio comun, o experto segun el tester, el pro es que si el tester es bueno puede encontrar defectos comunes que los desarrolladores olvidan, pero la contra es que consumen mucho tiempo y no siempre son replicables. 
 
-## Escenario 1: Actualizar formulario
+### Escenario 1: Actualizar formulario
 En esta prueba se va a actualizar manualmente los campos de texto para validar el funcionamiento de actualizar la informacion 
 
 | Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados (Id de las incidencias) |
@@ -11,7 +11,7 @@ En esta prueba se va a actualizar manualmente los campos de texto para validar e
 | P01                       | 11/30/2023          | Miguel Parra | Actualizar formulario    | Funcional                        | Postitivo                         | Estado de prueba      |https://youtu.be/dWamku74YE4  |No encontrada                                         |
 
 
-## Escenario 2: Revisar validaroes
+### Escenario 2: Revisar validaroes
 En esta prueba se va a a revizar los validores de texto para confirmar su funcionamiento
 
 | Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados (Id de las incidencias) |
