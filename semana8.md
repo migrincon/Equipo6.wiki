@@ -33,7 +33,7 @@ y haciendo click en datos aleatorios de la interfaz.
 
 
 ## Pruebas VRT
-El link del repositorio es https://github.com/maparrat/monkeyWeb en el archivo feature1.cy.js
+El link del repositorio es https://github.com/maparrat/monkeyWeb en el archivo feature1_datos.cy.js
 
 ### Escenario 1: Cambiar contrasela
 
