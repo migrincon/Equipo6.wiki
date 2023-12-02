@@ -55,7 +55,8 @@ En resumen, estas pruebas evalúan diferentes escenarios al intentar modificar l
 
 
 
-### Escenario 2: Clicks aleatoerios en el formulario
+### Escenario 2: Modificar Campo website
+
 
 Estas tres pruebas están diseñadas para verificar la funcionalidad de modificar el campo de "website" en la página de configuración de personal en Ghost. Aquí tienes un resumen de cada una:
 
